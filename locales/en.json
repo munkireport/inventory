@@ -3,7 +3,16 @@
         "versions": "Known versions of __app__"
     },
     "appversions_report": "App Versions Report",
+    "filter_placeholder": "Filter apps...",
     "inventory_items": "Inventory Items",
     "listing": "Inventory",
-    "report": "Inventory Report"
+    "other": "Other",
+    "no_apps_tracked": "No apps configured in APPS_TO_TRACK",
+    "report": "Inventory Report",
+    "tooltips": {
+        "inventory_items": "Inventory item name and client count.",
+        "app_versions": "App name, version, and install count.",
+        "app_versions_stacked": "Version share per tracked app; each bar segment is one version’s install share.",
+        "app_versions_total_count": "Devices with a matching install for this app."
+    }
 }

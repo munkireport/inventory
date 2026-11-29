@@ -15,24 +15,23 @@
 <script>
 $(document).on('appReady', function(){
   $.getJSON(appUrl + '/module/inventory/get_data/' + serialNumber, function(data){
-    tbody = $('table.inventory tbody');
-    $.each(data, function(i,item){
-
-      var row = '<tr>'+
-          '<td>'+item.name+'</td>'+
-          '<td>'+item.version+'</td>'+
-          '<td>'+item.bundleid+'</td>'+
-          '<td>'+item.path+'</td>'+
-      '</tr>';
-
-      tbody.append(row)
-    });
-
-    // Initialize datatables
-    $('.inventory').dataTable({
-      "bServerSide": false,
-      "aaSorting": [[1,'asc']],
-      "fnDrawCallback": function( oSettings ) {
+    // Initialize datatables from JSON (avoids per-row DOM appends)
+    $('.inventory').DataTable({
+      data: data || [],
+      deferRender: true,
+      order: [[1, 'asc']],
+      autoWidth: false,
+      columnDefs: [{
+        targets: '_all',
+        render: $.fn.dataTable.render.text()
+      }],
+      columns: [
+        { data: 'name' },
+        { data: 'version' },
+        { data: 'bundleid' },
+        { data: 'path' }
+      ],
+      drawCallback: function(oSettings) {
         $('#inventory-cnt').html(oSettings.fnRecordsTotal());
       }
     });
