@@ -43,11 +43,6 @@ class Inventory_processor extends Processor
                     unset($item['CFBundleName']);
                 }
 
-                // Limit version string to 78 characters due to existing database limitations 
-                if(array_key_exists('version', $item) && strlen($item['version']) > 78){
-                    $item['version'] = substr($item['version'],0,78);
-                }
-
                 $save_array[] = $item;
             }
 
