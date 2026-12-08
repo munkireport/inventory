@@ -70,7 +70,12 @@ class Inventory_controller extends Module_controller
         $data['page'] = 'clients';
         $name = rawurldecode($name);
         $version = rawurldecode($version);
-        $data['js_init'] = "initializeInventory('$name', '$version')";
+        // Encode as JS string literals, the listing view outputs js_init as-is in <script>
+        $data['js_init'] = sprintf(
+            'initializeInventory(%s, %s)',
+            json_encode($name, JSON_HEX_TAG|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_HEX_AMP),
+            json_encode($version, JSON_HEX_TAG|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_HEX_AMP)
+        );
 
         $listing = new Listing($this->modules->getListing('inventory', 'inventory_detail'));
         $listing->render($data);
