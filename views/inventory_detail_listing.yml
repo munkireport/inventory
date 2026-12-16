@@ -1,4 +1,4 @@
-i18n_title: ard.listing.title
+i18n_title: inventory.listing
 js_link: module/inventory/js/inventory_format
 table:
     -

@@ -3,7 +3,16 @@
         "versions": "Versions connues du __app__"
     },
     "appversions_report": "Versions des Apps",
+    "filter_placeholder": "Filtrer les apps...",
     "inventory_items": "Objets dans l'inventaire",
     "listing": "Inventaire",
-    "report": "Inventaire"
+    "other": "Autres",
+    "no_apps_tracked": "Aucune app configuree dans APPS_TO_TRACK",
+    "report": "Inventaire",
+    "tooltips": {
+        "inventory_items": "Nom de l'element d'inventaire et nombre de clients.",
+        "app_versions": "Nom de l'app, version et nombre d'installations.",
+        "app_versions_stacked": "Part de chaque version par app suivie ; chaque segment est une version.",
+        "app_versions_total_count": "Nombre total d appareils avec une installation correspondante pour cette app."
+    }
 }

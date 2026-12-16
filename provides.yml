@@ -5,5 +5,6 @@ listings:
     inventory_detail: { view: inventory_detail_listing, i18n: inventory.listing, hide_from_menu: true }
 widgets:
     app: { view: app_widget }
+    app_versions_stacked: { view: app_versions_stacked_widget }
 reports:
     appVersions: { view: appversions_report, i18n: inventory.appversions_report }

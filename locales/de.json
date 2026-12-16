@@ -3,7 +3,16 @@
         "versions": "Bekannte Versionen von __app__"
     },
     "appversions_report": "App Versions Report",
+    "filter_placeholder": "Apps filtern...",
     "inventory_items": "Inventar",
     "listing": "Inventar",
-    "report": "Inventar Report"
+    "other": "Andere",
+    "no_apps_tracked": "Keine Apps in APPS_TO_TRACK konfiguriert",
+    "report": "Inventar Report",
+    "tooltips": {
+        "inventory_items": "Inventar-Elementname und Clientanzahl.",
+        "app_versions": "App-Name, Version und Installationsanzahl.",
+        "app_versions_stacked": "Zeigt die Verteilung der App-Versionen pro verfolgter App. Jedes Balkensegment stellt den Anteil der Installationen einer bestimmten Version dar.",
+        "app_versions_total_count": "Gesamtzahl der Geraete mit passender App-Installation."
+    }
 }
