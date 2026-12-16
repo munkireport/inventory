@@ -76,10 +76,6 @@ class Inventory_controller extends Module_controller
      **/
     public function appVersionsBatch()
     {
-        if (! $this->authorized()) {
-            redirect('auth/login');
-        }
-
         // Support structured tracker objects for exact name or bundleid matching.
         if (isset($_GET['trackers'])) {
             $decoded = json_decode((string) $_GET['trackers'], true);
