@@ -3,17 +3,6 @@ Inventory module
 
 Gathers inventory information found in `/Library/Managed Installs/ApplicationInventory.plist`
 
-## Table Schema
-
-The table provides the following information per item:
-
-* id (bigint) Unique id
-* serial_number (string) Serial Number
-* name (string) Name
-* version (string) Version (up to 255 characters)
-* bundleid (string) Bundle ID
-* bundlename (string) Bundle Name
-* path (string) Path
 
 Configuration
 -------------
@@ -124,3 +113,13 @@ row3:
     disk_report:
     uptime:
 ```
+
+Table Schema
+------
+* id (bigint) Unique id
+* serial_number (string) Serial Number
+* name (string) Name
+* version (string) Version (up to 255 characters)
+* bundleid (string) Bundle ID
+* bundlename (string) Bundle Name
+* path (string) Path
